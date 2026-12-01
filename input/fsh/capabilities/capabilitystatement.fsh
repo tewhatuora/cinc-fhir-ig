@@ -7,7 +7,7 @@ Usage: #definition
 * contact[+].name = "Health New Zealand Te Whatu Ora"
 * contact[=].telecom.value = "https://www.tewhatuora.govt.nz"
 * contact[=].telecom.system = #url
-* version = "1.5.0"
+* version = "1.5.1"
 * status = #active
 * date = "2026-11-17"
 * publisher = "Te Whatu Ora"

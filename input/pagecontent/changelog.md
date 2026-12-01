@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.5.1 (2026-11-17)
+### Urgent Care Encounter participant is optional
+`UrgentCareEncounter.participant` is back to `0..*` (optional). `participant.individual` remains `1..1` when a
+`participant` is present. The profile is now at version 1.3.1.
+
 ## v1.5.0 (2026-11-17)
 ### Urgent Care Encounter phase 2 attributes
 The `UrgentCareEncounter` profile is now at version 1.3.0.
@@ -8,7 +13,7 @@ The `UrgentCareEncounter` profile is now at version 1.3.0.
 - Added the `sct-nz-urgent-care-point-of-care-tests-fragment` code system fragment, with a required binding from
   `pointOfCareTests`.
 - Aligned cardinality with the landing page: `identifier.system`, `identifier.value`, `participant.individual`,
-  `serviceProvider` and `period.start` are now `1..1`, and `participant` is `1..*`.
+  `serviceProvider` and `period.start` are now `1..1`.
 - `regCode` now has a required binding to the new `SharedCareRegistrationCodeVS` value set (`enrolled`, `casual`).
 
 ## v1.4.8 (2026-10-28)
