@@ -4,7 +4,7 @@ Id: UrgentCareEncounter
 Title: "Urgent Care Encounter"
 Description: """A FHIR resource profile for operational reporting of Urgent Care encounters."""
 
-* ^version = "1.3.0"
+* ^version = "1.3.1"
 * ^purpose = "A FHIR resource profile for operational reporting of Urgent Care encounters."
 * ^status = #active
 * ^jurisdiction = urn:iso:std:iso:3166#NZ
@@ -46,7 +46,7 @@ Description: """A FHIR resource profile for operational reporting of Urgent Care
 * serviceProvider only Reference(Organization)
 * insert LocalIdentifierDocs(serviceProvider)
 
-* participant 1..*
+* participant 0..*
 * participant ^short = "Practitioners involved in the encounter"
 * participant.individual 1..1
 * participant.individual only Reference(NzPractitioner)
