@@ -35,8 +35,20 @@ Description: """A FHIR resource profile for operational reporting of Urgent Care
 
 * serviceType 0..1
 
-* insert ProfilePatient(subject)
+// Same as ProfilePatient(subject), except identifier is 0..1 (see invariant below)
+* subject 1..1
+* subject only Reference(NzPatient or Patient)
+* subject.type = "Patient"
+* subject.type 1..1
+* subject.identifier 0..1
+* subject.identifier.system 1..1
+* subject.identifier.system = "https://standards.digital.health.nz/ns/nhi-id" (exactly)
+* subject.identifier.value ^short = "Must be an absolute URL reference to the patient on the NHI system. See constraints for details."
+* subject.identifier.value 1..1
+* subject.identifier.value obeys nhi-value-format
 * subject.display 0..0
+* subject.extension 0..1
+* subject obeys urgent-care-subject-identifier-or-data-absent-reason
 
 * partOf 0..1
 * partOf only Reference(Encounter)
@@ -101,3 +113,8 @@ Description: """A FHIR resource profile for operational reporting of Urgent Care
     UrgentCarePrimeIncidentNumber named masterIncidentNumber 0..1
 
 * extension[regCode].valueString from SharedCareRegistrationCodeVS (required)
+
+Invariant: urgent-care-subject-identifier-or-data-absent-reason
+Description: "Either subject.identifier (NHI) must be present, or the subject must carry a data-absent-reason extension. An NHI may not yet exist where the patient has not been positively identified (e.g. no-show, abandoned or failed encounters)."
+Severity: #error
+Expression: "identifier.exists() or extension.where(url = 'http://hl7.org/fhir/StructureDefinition/data-absent-reason').exists()"
