@@ -96,6 +96,7 @@ parameters:
     - https://build.fhir.org/ig/tewhatuora/cinc-fhir-ig/Questionnaire/PregnancyAssessmentSurveyQuestionnaire
     - https://build.fhir.org/ig/tewhatuora/cinc-fhir-ig/Questionnaire/RespiratoryAdultHealthQuestionnaire
     - https://build.fhir.org/ig/tewhatuora/cinc-fhir-ig/Questionnaire/WidespreadPainIndexQuestionnaire
+    - https://build.fhir.org/ig/tewhatuora/cinc-fhir-ig/Questionnaire/GastroenterologyHealthQuestionnaire
 #   excludettl: true
 #   validation: [allow-any-extensions, no-broken-links]
 #
@@ -281,6 +282,7 @@ groups:
       - EntericsInformQuestionnaire
       - RespiratoryAdultHealthQuestionnaire
       - WidespreadPainIndexQuestionnaire
+      - GastroenterologyHealthQuestionnaire
 
   QuestionnaireResponseExamples:
     name: Shared Care API QuestionnaireResponse examples
