@@ -117,4 +117,4 @@ Description: """A FHIR resource profile for operational reporting of Urgent Care
 Invariant: urgent-care-subject-identifier-or-data-absent-reason
 Description: "Either subject.identifier (NHI) must be present, or the subject must carry a data-absent-reason extension. An NHI may not yet exist where the patient has not been positively identified (e.g. no-show, abandoned or failed encounters)."
 Severity: #error
-Expression: "identifier.exists() or extension.where(url = 'http://hl7.org/fhir/StructureDefinition/data-absent-reason').exists()"
+Expression: "identifier.exists() xor extension.where(url = 'http://hl7.org/fhir/StructureDefinition/data-absent-reason').exists()"
