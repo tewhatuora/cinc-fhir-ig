@@ -47,7 +47,7 @@ Description: """A FHIR resource profile for operational reporting of Urgent Care
 * subject.identifier.value 1..1
 * subject.identifier.value obeys nhi-value-format
 * subject.display 0..0
-* subject.extension 0..1
+* subject.extension contains http://hl7.org/fhir/StructureDefinition/data-absent-reason named dataAbsentReason 0..1
 * subject obeys urgent-care-subject-identifier-or-data-absent-reason
 
 * partOf 0..1
