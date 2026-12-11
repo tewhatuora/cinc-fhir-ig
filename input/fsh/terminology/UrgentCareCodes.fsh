@@ -41,3 +41,13 @@ Description: "Patient enrolment status at the practice (enrolled or casual)."
 * ^status = #active
 * ^experimental = false
 * include codes from system shared-care-registration-code-cs
+
+ValueSet: UrgentCareModeOfArrivalVS
+Id: nz-urgentcare-modeOfArrival-valueset
+Title: "Urgent Care Mode of Arrival"
+Description: "Subset of the HL7 v2 Mode of Arrival table (0430) for Urgent Care. Urgent Care only needs to know whether the patient arrived by ambulance: A (Ambulance), O (Other) or U (Unknown)."
+* ^status = #active
+* ^experimental = false
+* http://terminology.hl7.org/CodeSystem/v2-0430#A "Ambulance"
+* http://terminology.hl7.org/CodeSystem/v2-0430#O "Other"
+* http://terminology.hl7.org/CodeSystem/v2-0430#U "Unknown"
