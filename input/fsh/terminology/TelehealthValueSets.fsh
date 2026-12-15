@@ -134,6 +134,7 @@ ValueSet: OnlineGpReferralSource
 Id: onlinegp-referral-source
 Title: "Online GP Referral Source"
 Description: "Allowed referral sources for Online GP encounters."
+* ^version = "1.6.1"
 * ^status = #draft
 * $sct#185369008 "Referred by pharmacist"
 * $sct#659821000210106 "Referred by urgent care clinic"
