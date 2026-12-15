@@ -113,6 +113,7 @@ Description: """A FHIR resource profile for operational reporting of Urgent Care
     UrgentCarePrimeIncidentNumber named masterIncidentNumber 0..1
 
 * extension[regCode].valueString from SharedCareRegistrationCodeVS (required)
+* extension[modeOfArrival].valueCoding from UrgentCareModeOfArrivalVS (required)
 
 Invariant: urgent-care-subject-identifier-or-data-absent-reason
 Description: "Either subject.identifier (NHI) must be present, or the subject must carry a data-absent-reason extension. An NHI may not yet exist where the patient has not been positively identified (e.g. no-show, abandoned or failed encounters)."
