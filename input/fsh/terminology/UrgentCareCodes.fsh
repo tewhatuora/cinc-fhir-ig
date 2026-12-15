@@ -8,12 +8,12 @@ Description: "A fragment of the SNOMED CT NZ edition (http://snomed.info/sct/210
 * ^experimental = false
 * ^caseSensitive = true
 * ^content = #fragment
-* #105000003 "Troponin measurement" "Troponin measurement (procedure)"
-* #26604007 "FBC - Full blood count" "Complete blood count (procedure)"
-* #767002 "WBC - White blood cell count" "White blood cell count (procedure)"
-* #79301008 "Electrolytes measurement" "Electrolytes measurement (procedure)"
-* #70648006 "D-dimer assay" "D-dimer assay (procedure)"
-* #55235003 "CRP - C-reactive protein level" "C-reactive protein measurement (procedure)"
+* $sct#105000003 "Troponin measurement" "Troponin measurement (procedure)"
+* $sct#26604007 "FBC - Full blood count" "Complete blood count (procedure)"
+* $sct#767002 "WBC - White blood cell count" "White blood cell count (procedure)"
+* $sct#79301008 "Electrolytes measurement" "Electrolytes measurement (procedure)"
+* $sct#70648006 "D-dimer assay" "D-dimer assay (procedure)"
+* $sct#55235003 "CRP - C-reactive protein level" "C-reactive protein measurement (procedure)"
 
 ValueSet: UrgentCarePointOfCareTestsVS
 Id: nz-urgent-care-point-of-care-tests-vs
