@@ -49,26 +49,16 @@ Description: "Example of an urgent care encounter for walk-in clinic services"
 * length.code = #min
 
 * extension[diagnosis][0].valueCodeableConcept.coding.system = "http://snomed.info/sct"
-* extension[diagnosis][0].valueCodeableConcept.coding.version = "http://snomed.info/sct/21000210109"
 * extension[diagnosis][0].valueCodeableConcept.coding.code = #10509002
 * extension[diagnosis][0].valueCodeableConcept.coding.display = "Acute bronchitis"
 * extension[diagnosis][0].valueCodeableConcept.text = "Acute bronchitis"
 
 * extension[diagnosis][1].valueCodeableConcept.coding.system = "http://snomed.info/sct"
-* extension[diagnosis][1].valueCodeableConcept.coding.version = "http://snomed.info/sct/21000210109"
 * extension[diagnosis][1].valueCodeableConcept.coding.code = #49727002
 * extension[diagnosis][1].valueCodeableConcept.coding.display = "Cough"
 * extension[diagnosis][1].valueCodeableConcept.text = "Cough"
 
-* hospitalization.dischargeDisposition.coding.system = "http://snomed.info/sct"
-* hospitalization.dischargeDisposition.coding.version = "http://snomed.info/sct/21000210109"
-* hospitalization.dischargeDisposition.coding.code = #444019000
-* hospitalization.dischargeDisposition.coding.display = "Did not wait for treatment"
-
-* hospitalization.admitSource.coding.system = "http://snomed.info/sct"
-* hospitalization.admitSource.coding.version = "http://snomed.info/sct/21000210109"
-* hospitalization.admitSource.coding.code = #301661000210103
-* hospitalization.admitSource.coding.display = "Referred by emergency department"
+* hospitalization.dischargeDisposition = $sct#306689006 "Discharge to home"
 
 * location[+].location.display = "Urgent Care Waiting Area"
 * location[=].status = #active
