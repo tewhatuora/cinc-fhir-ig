@@ -53,7 +53,7 @@ Description: "FHIR profile for New Zealand pharmacy claim responses"
 
 * item.extension contains
     SharedCareProductOrService named productOrService 1..1 and
-    SharedCareReviewOutcome named reviewOutcome 1..1 and
+    PharmacyItemReviewOutcome named reviewOutcome 1..1 and
     shared-care-trace-number named traceNumber 0..*
 
 * item.extension[productOrService] ^short = "Product or Service code"

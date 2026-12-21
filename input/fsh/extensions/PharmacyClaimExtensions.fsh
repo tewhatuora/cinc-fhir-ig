@@ -194,6 +194,19 @@ Context: Claim.item
 * value[x] only boolean
 * valueBoolean 1..1
 
+Extension: PharmacyItemReviewOutcome
+Id: pharmacy-item-review-outcome
+Title: "Pharmacy Claim Item Review Outcome"
+Description: "Adjudication result for pharmacy claim items"
+Context: ClaimResponse.item
+* extension contains
+    decision 0..1 and
+    reason 0..*
+* extension[decision].value[x] only CodeableConcept
+* extension[decision].valueCodeableConcept from ClaimDecisionCodes
+* extension[reason].value[x] only CodeableConcept
+* extension[reason].valueCodeableConcept from ClaimDecisionReasonCodes (preferred)
+
 Extension: PharmacyItemDetailReviewOutcome
 Id: pharmacy-item-detail-review-outcome
 Title: "Pharmacy Claim Item Detail Review Outcome"
@@ -206,7 +219,7 @@ Context: ClaimResponse.item.detail
 * extension[decision].valueCodeableConcept from ClaimDecisionCodes
 * extension[reason].value[x] only CodeableConcept
 * extension[reason].valueCodeableConcept 0..1
-* extension[reason].valueCodeableConcept from ClaimDecisionReasonCodes
+* extension[reason].valueCodeableConcept from ClaimDecisionReasonCodes (preferred)
 
 Extension: PharmacyItemDetailProductOrService
 Id: pharmacy-item-detail-product-or-service
