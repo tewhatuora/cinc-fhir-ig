@@ -3,7 +3,7 @@ Parent: ClaimResponse
 Id: NzPharmacyClaimResponse
 Title: "New Zealand Pharmacy Claim Response"
 Description: "FHIR profile for New Zealand pharmacy claim responses"
-* ^version = "1.0.0"
+* ^version = "1.0.1"
 * ^status = #active
 * ^jurisdiction = urn:iso:std:iso:3166#NZ
 
