@@ -211,6 +211,7 @@ Extension: PharmacyItemDetailReviewOutcome
 Id: pharmacy-item-detail-review-outcome
 Title: "Pharmacy Claim Item Detail Review Outcome"
 Context: ClaimResponse.item.detail
+* ^version = "1.5.2"
 * extension contains
     decision 1..1 and
     reason 0..*
